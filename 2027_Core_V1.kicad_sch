@@ -2084,6 +2084,16 @@
 			(embedded_fonts no)
 		)
 	)
+	(text "REARRANGE THE SPI2 BUS PLEASE"
+		(exclude_from_sim no)
+		(at 171.958 115.062 0)
+		(effects
+			(font
+				(size 3.81 3.81)
+			)
+		)
+		(uuid "533a3bd8-a200-49f0-ae6a-22c0219912ad")
+	)
 	(text "JST_XH"
 		(exclude_from_sim no)
 		(at 257.81 38.608 0)
@@ -4556,7 +4566,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Connector_AMASS:AMASS_XT30U-F_1x02_P5.0mm_Vertical"
+		(property "Footprint" "Connector_AMASS:AMASS_XT30PW-F_1x02_P2.50mm_Horizontal"
 			(at 34.29 140.97 0)
 			(hide yes)
 			(show_name no)
@@ -11312,7 +11322,7 @@
 			)
 		)
 		(pin "MA1+" input
-			(at 242.57 81.28 0)
+			(at 242.57 76.2 0)
 			(uuid "ef153198-481f-48df-8759-385f25bd0693")
 			(effects
 				(font
@@ -11322,7 +11332,7 @@
 			)
 		)
 		(pin "MA1-" input
-			(at 242.57 83.82 0)
+			(at 242.57 78.74 0)
 			(uuid "a8283202-dde7-49f1-a4ed-de87b6d96f93")
 			(effects
 				(font
@@ -11332,7 +11342,7 @@
 			)
 		)
 		(pin "MA2+" input
-			(at 242.57 104.14 0)
+			(at 242.57 99.06 0)
 			(uuid "b7659757-d531-4047-93db-3197a6297b78")
 			(effects
 				(font
@@ -11342,7 +11352,7 @@
 			)
 		)
 		(pin "MA2-" input
-			(at 242.57 106.68 0)
+			(at 242.57 101.6 0)
 			(uuid "12018641-4366-4de7-9333-c5f48a448cd5")
 			(effects
 				(font
@@ -11352,7 +11362,7 @@
 			)
 		)
 		(pin "MA3+" input
-			(at 242.57 127 0)
+			(at 242.57 121.92 0)
 			(uuid "5a74f161-d2eb-408c-b3a3-694284e33d2d")
 			(effects
 				(font
@@ -11362,7 +11372,7 @@
 			)
 		)
 		(pin "MA3-" input
-			(at 242.57 129.54 0)
+			(at 242.57 124.46 0)
 			(uuid "8c2b1e13-ce7e-492b-9e1a-040adcbd03b9")
 			(effects
 				(font
@@ -11372,7 +11382,7 @@
 			)
 		)
 		(pin "MA4+" input
-			(at 242.57 149.86 0)
+			(at 242.57 144.78 0)
 			(uuid "1f51b4ee-3f2c-46c9-bc67-52b89a993832")
 			(effects
 				(font
@@ -11382,7 +11392,7 @@
 			)
 		)
 		(pin "MA4-" input
-			(at 242.57 152.4 0)
+			(at 242.57 147.32 0)
 			(uuid "0c5a3777-0d25-407e-8c2f-d6e0e07deb50")
 			(effects
 				(font
@@ -11392,7 +11402,7 @@
 			)
 		)
 		(pin "SL1+" input
-			(at 242.57 76.2 0)
+			(at 242.57 83.82 0)
 			(uuid "3ef90ac5-0935-4bee-85d6-8737082d1554")
 			(effects
 				(font
@@ -11402,7 +11412,7 @@
 			)
 		)
 		(pin "SL1-" input
-			(at 242.57 78.74 0)
+			(at 242.57 81.28 0)
 			(uuid "eba458f4-7e55-4f42-9ec7-de0e23322567")
 			(effects
 				(font
@@ -11412,7 +11422,7 @@
 			)
 		)
 		(pin "SL2+" input
-			(at 242.57 99.06 0)
+			(at 242.57 106.68 0)
 			(uuid "6ad29812-1bed-41bf-9dcb-2f1c8b6d7e29")
 			(effects
 				(font
@@ -11422,7 +11432,7 @@
 			)
 		)
 		(pin "SL2-" input
-			(at 242.57 101.6 0)
+			(at 242.57 104.14 0)
 			(uuid "89dd9290-7e01-40da-9661-3d5e442a8eb7")
 			(effects
 				(font
@@ -11432,7 +11442,7 @@
 			)
 		)
 		(pin "SL3+" input
-			(at 242.57 121.92 0)
+			(at 242.57 129.54 0)
 			(uuid "96139edb-0c45-4d3f-86d7-1f7d727a0b98")
 			(effects
 				(font
@@ -11442,7 +11452,7 @@
 			)
 		)
 		(pin "SL3-" input
-			(at 242.57 124.46 0)
+			(at 242.57 127 0)
 			(uuid "d897ece8-bf5f-42df-b3cd-254cb708bcc3")
 			(effects
 				(font
@@ -11452,7 +11462,7 @@
 			)
 		)
 		(pin "SL4+" input
-			(at 242.57 144.78 0)
+			(at 242.57 152.4 0)
 			(uuid "f5ba3910-3b28-41a6-a2ab-1b7dd25dee98")
 			(effects
 				(font
@@ -11462,7 +11472,7 @@
 			)
 		)
 		(pin "SL4-" input
-			(at 242.57 147.32 0)
+			(at 242.57 149.86 0)
 			(uuid "b8a97a21-7559-4d02-a4fd-61036bba50c5")
 			(effects
 				(font
