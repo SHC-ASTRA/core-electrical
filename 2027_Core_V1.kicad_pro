@@ -430,7 +430,7 @@
         "uuid": "2c4b780f-5117-4c97-aaa2-49e48438515b"
       }
     ],
-    "used_designators": "#PWR1-55,A1-4,C1-13,J1-34,M1,R1-21,U1,U3-7",
+    "used_designators": "#PWR1-107,A1-6,C1-21,D1-3,H1-4,J1-34,M1,R1-45,U1,U3-10",
     "variants": []
   },
   "sheets": [
@@ -452,7 +452,7 @@
     ],
     [
       "19f563e7-faac-4984-a728-b4e55560fdbb",
-      "Jetson Tranciever"
+      "Jetson Transceiver"
     ],
     [
       "191f8a12-c533-46ce-8b8a-4732a0c39d3d",
