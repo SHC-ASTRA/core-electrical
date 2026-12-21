@@ -703,6 +703,28 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 90.17 46.99)
+		(end 212.09 128.27)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "e7f602f0-80e3-4f83-9b92-b61df88a0efe")
+	)
+	(text "Single Supply CANbus Transceiver"
+		(exclude_from_sim no)
+		(at 126.492 53.34 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "739d7fb5-f47d-4a90-98fd-69ffb26cdeae")
+	)
 	(junction
 		(at 110.49 88.9)
 		(diameter 0)
@@ -811,7 +833,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 88.9) (xy 190.5 88.9)
+			(xy 177.8 88.9) (xy 190.5 88.9)
 		)
 		(stroke
 			(width 0)
@@ -861,7 +883,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 99.06) (xy 176.53 99.06)
+			(xy 153.67 99.06) (xy 172.72 99.06)
 		)
 		(stroke
 			(width 0)
@@ -901,7 +923,7 @@
 	)
 	(wire
 		(pts
-			(xy 181.61 99.06) (xy 190.5 99.06)
+			(xy 177.8 99.06) (xy 190.5 99.06)
 		)
 		(stroke
 			(width 0)
@@ -961,7 +983,7 @@
 	)
 	(wire
 		(pts
-			(xy 153.67 88.9) (xy 176.53 88.9)
+			(xy 153.67 88.9) (xy 172.72 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1211,7 +1233,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 179.07 88.9 90)
+		(at 175.26 88.9 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1221,7 +1243,7 @@
 		(dnp no)
 		(uuid "3fcaab8f-5f6b-4e13-995b-586892c059f2")
 		(property "Reference" "R4"
-			(at 179.07 87.376 90)
+			(at 175.26 87.376 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1231,7 +1253,7 @@
 			)
 		)
 		(property "Value" "60"
-			(at 179.07 90.932 90)
+			(at 175.26 90.932 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1241,7 +1263,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 179.07 88.9 0)
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1252,7 +1274,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 88.9 0)
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1263,7 +1285,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 179.07 88.9 0)
+			(at 175.26 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1290,7 +1312,7 @@
 	)
 	(symbol
 		(lib_id "Device:R_Small")
-		(at 179.07 99.06 90)
+		(at 175.26 99.06 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1300,7 +1322,7 @@
 		(dnp no)
 		(uuid "47b0c138-6aa7-4d04-a44d-aee34287dbc2")
 		(property "Reference" "R5"
-			(at 179.07 97.282 90)
+			(at 175.26 97.282 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1310,7 +1332,7 @@
 			)
 		)
 		(property "Value" "60"
-			(at 179.07 100.838 90)
+			(at 175.26 100.838 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1320,7 +1342,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 179.07 99.06 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1331,7 +1353,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 179.07 99.06 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1342,7 +1364,7 @@
 			)
 		)
 		(property "Description" "Resistor, small symbol"
-			(at 179.07 99.06 0)
+			(at 175.26 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

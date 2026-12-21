@@ -825,6 +825,70 @@
 			(embedded_fonts no)
 		)
 	)
+	(rectangle
+		(start 82.55 58.42)
+		(end 138.43 121.92)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "091acaf5-aa03-4677-81bb-a38c4b740268")
+	)
+	(rectangle
+		(start 143.51 58.42)
+		(end 199.39 121.92)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(fill
+			(type none)
+		)
+		(uuid "64d976c6-89ff-4427-9315-e6b68ab587c0")
+	)
+	(text "BMP581 Breakout"
+		(exclude_from_sim no)
+		(at 101.854 62.992 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "190de5dc-7a32-4654-9078-03646965f6c0")
+	)
+	(text "NEO-M9N Breakout"
+		(exclude_from_sim no)
+		(at 164.592 62.992 0)
+		(effects
+			(font
+				(size 2.54 2.54)
+			)
+		)
+		(uuid "552f7ab6-d834-443c-bfcc-ec0b126e6fa1")
+	)
+	(text "Will transistion to custom \nbreakout in next revision"
+		(exclude_from_sim no)
+		(at 111.252 70.866 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "55c1e101-4e3d-4a69-bd91-04beceb578e9")
+	)
+	(text "Will transistion to custom \nbreakout in next revision"
+		(exclude_from_sim no)
+		(at 172.212 70.866 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+		(uuid "6a0452ef-4ca0-401b-b08c-d9a423844353")
+	)
 	(no_connect
 		(at 160.02 93.98)
 		(uuid "1b542741-eb71-4ba5-8c7c-556477987fd7")
@@ -846,7 +910,7 @@
 		(uuid "5b7a79de-9751-4a62-a30d-5defab1ab7d1")
 	)
 	(no_connect
-		(at 135.89 82.55)
+		(at 120.65 85.09)
 		(uuid "a872bd8c-7eec-4ecb-bb70-3617b7b86e16")
 	)
 	(no_connect
@@ -854,7 +918,7 @@
 		(uuid "bd409f58-c8e0-4cae-8a10-6c0e924d7891")
 	)
 	(no_connect
-		(at 135.89 90.17)
+		(at 120.65 92.71)
 		(uuid "bfda3372-8a2a-4b54-a910-f5a19acad403")
 	)
 	(no_connect
@@ -862,7 +926,7 @@
 		(uuid "d9d23dbe-ab97-4e29-9661-e65827c08c1a")
 	)
 	(no_connect
-		(at 115.57 93.98)
+		(at 100.33 96.52)
 		(uuid "dd3fab9c-919e-4a61-a9bb-2d4a5fe87921")
 	)
 	(no_connect
@@ -871,7 +935,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 93.98) (xy 135.89 93.98)
+			(xy 123.19 96.52) (xy 120.65 96.52)
 		)
 		(stroke
 			(width 0)
@@ -881,7 +945,7 @@
 	)
 	(wire
 		(pts
-			(xy 115.57 82.55) (xy 111.76 82.55)
+			(xy 100.33 85.09) (xy 96.52 85.09)
 		)
 		(stroke
 			(width 0)
@@ -901,7 +965,7 @@
 	)
 	(wire
 		(pts
-			(xy 138.43 95.25) (xy 138.43 93.98)
+			(xy 123.19 97.79) (xy 123.19 96.52)
 		)
 		(stroke
 			(width 0)
@@ -931,7 +995,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 82.55) (xy 111.76 81.28)
+			(xy 96.52 85.09) (xy 96.52 83.82)
 		)
 		(stroke
 			(width 0)
@@ -962,7 +1026,7 @@
 	)
 	(hierarchical_label "Sensors_SDA"
 		(shape bidirectional)
-		(at 115.57 90.17 180)
+		(at 100.33 92.71 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -995,7 +1059,7 @@
 	)
 	(hierarchical_label "Sensors_SCL"
 		(shape bidirectional)
-		(at 115.57 86.36 180)
+		(at 100.33 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1006,7 +1070,7 @@
 	)
 	(hierarchical_label "BMP_INT"
 		(shape bidirectional)
-		(at 135.89 86.36 0)
+		(at 120.65 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1017,7 +1081,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 138.43 95.25 0)
+		(at 123.19 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1028,7 +1092,7 @@
 		(fields_autoplaced yes)
 		(uuid "0f77d84c-7a00-42aa-b3d6-8c787716f6fc")
 		(property "Reference" "#PWR02"
-			(at 138.43 101.6 0)
+			(at 123.19 104.14 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1039,7 +1103,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 138.43 100.33 0)
+			(at 123.19 102.87 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1049,7 +1113,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 138.43 95.25 0)
+			(at 123.19 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1060,7 +1124,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 138.43 95.25 0)
+			(at 123.19 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1071,7 +1135,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 138.43 95.25 0)
+			(at 123.19 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1173,7 +1237,7 @@
 	)
 	(symbol
 		(lib_id "Symbols:BMP581")
-		(at 125.73 81.28 0)
+		(at 110.49 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1184,7 +1248,7 @@
 		(fields_autoplaced yes)
 		(uuid "e8aa6141-6c8f-4ebd-8e7e-b7f95fb091ed")
 		(property "Reference" "A5"
-			(at 125.73 73.66 0)
+			(at 110.49 76.2 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1194,7 +1258,7 @@
 			)
 		)
 		(property "Value" "BMP581"
-			(at 125.73 76.2 0)
+			(at 110.49 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1204,7 +1268,7 @@
 			)
 		)
 		(property "Footprint" "Footprints:BMP388"
-			(at 125.73 81.28 0)
+			(at 110.49 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1215,7 +1279,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 125.73 81.28 0)
+			(at 110.49 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1226,7 +1290,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 125.73 81.28 0)
+			(at 110.49 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1468,7 +1532,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 111.76 81.28 0)
+		(at 96.52 83.82 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -1479,7 +1543,7 @@
 		(fields_autoplaced yes)
 		(uuid "fab636b4-7647-48e4-bfc3-bf3342c9570f")
 		(property "Reference" "#PWR03"
-			(at 111.76 85.09 0)
+			(at 96.52 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1490,7 +1554,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 111.76 76.2 0)
+			(at 96.52 78.74 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -1500,7 +1564,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 111.76 81.28 0)
+			(at 96.52 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1511,7 +1575,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 111.76 81.28 0)
+			(at 96.52 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1522,7 +1586,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 111.76 81.28 0)
+			(at 96.52 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
