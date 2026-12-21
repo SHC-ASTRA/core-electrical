@@ -1479,6 +1479,25 @@
 				)
 			)
 			(symbol "TMUX1209RSVR_1_1"
+				(pin no_connect line
+					(at 7.62 20.32 180)
+					(length 2.54)
+					(hide yes)
+					(name "NC"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.27 1.27)
+							)
+						)
+					)
+				)
 				(pin bidirectional line
 					(at -15.24 5.08 0)
 					(length 2.54)
@@ -6077,6 +6096,9 @@
 		)
 		(pin "5"
 			(uuid "b4a324dc-844c-48f2-921b-b3fa33693f57")
+		)
+		(pin "1"
+			(uuid "eae11328-0a8b-4db9-a532-dcd6e0266d82")
 		)
 		(instances
 			(project "2027_Core_V1"

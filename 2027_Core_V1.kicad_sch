@@ -4314,7 +4314,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5569-04A1_2x02_P4.20mm_Horizontal"
+		(property "Footprint" "Connector_Molex:Molex_Mini-Fit_Jr_5569-04A2_2x02_P4.20mm_Horizontal"
 			(at 157.48 161.29 0)
 			(hide yes)
 			(show_name no)
@@ -11161,7 +11161,7 @@
 				(justify right)
 			)
 		)
-		(property "Footprint" "Footprints:S03BPASK2LFSN"
+		(property "Footprint" "Footprints:CONN_B03B-PASK-1 LF SN_JST"
 			(at 200.66 29.21 0)
 			(hide yes)
 			(show_name no)
