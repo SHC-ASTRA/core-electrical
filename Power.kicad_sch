@@ -1446,6 +1446,12 @@
 		(color 0 0 0 0)
 		(uuid "f18ef5ef-c6fd-44ff-b24f-8811ee399653")
 	)
+	(junction
+		(at 214.63 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "f24dccc8-6128-4102-8a64-47defe4616a7")
+	)
 	(no_connect
 		(at 74.93 69.85)
 		(uuid "1f5d7b57-5a98-4a58-a5a9-4e97877dff91")
@@ -1604,6 +1610,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 99.06) (xy 214.63 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1caf493c-06d8-4c2a-ab34-7f73d8c62f1f")
+	)
+	(wire
+		(pts
 			(xy 167.64 88.9) (xy 177.8 88.9)
 		)
 		(stroke
@@ -1691,6 +1707,16 @@
 			(type default)
 		)
 		(uuid "480130ee-94e0-4ce7-a8f9-ea366d4c56b9")
+	)
+	(wire
+		(pts
+			(xy 214.63 99.06) (xy 215.9 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "49044659-f8e7-4748-8f5a-40693e5ed4d8")
 	)
 	(wire
 		(pts
@@ -1994,6 +2020,16 @@
 	)
 	(wire
 		(pts
+			(xy 214.63 109.22) (xy 214.63 110.49)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c80a0b93-62e1-407a-b494-bfe7d6be8683")
+	)
+	(wire
+		(pts
 			(xy 64.77 106.68) (xy 64.77 110.49)
 		)
 		(stroke
@@ -2014,7 +2050,7 @@
 	)
 	(wire
 		(pts
-			(xy 213.36 99.06) (xy 215.9 99.06)
+			(xy 213.36 99.06) (xy 214.63 99.06)
 		)
 		(stroke
 			(width 0)
@@ -2795,6 +2831,87 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:R_Small")
+		(at 214.63 106.68 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "191a2580-0419-4258-80e0-5c1e0b1457b7")
+		(property "Reference" "R47"
+			(at 215.9 105.41 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.016 1.016)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10k"
+			(at 215.9 107.95 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 214.63 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Resistor, small symbol"
+			(at 214.63 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a902fc3f-d2ac-4fd0-8177-b52d3e171522")
+		)
+		(pin "2"
+			(uuid "74e83cb7-e58f-4b29-8271-e42d02868dbc")
+		)
+		(instances
+			(project "2027_Core_V1"
+				(path "/2c4b780f-5117-4c97-aaa2-49e48438515b/1eb93cc5-745c-4b38-adcd-5247dd86d929"
+					(reference "R47")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "power:+12V")
 		(at 139.7 110.49 0)
 		(unit 1)
@@ -2848,7 +2965,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+16V8\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 139.7 110.49 0)
 			(hide yes)
 			(show_name no)
@@ -3766,7 +3883,7 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+19V\""
+		(property "Description" "Power symbol creates a global label with name \"+12V\""
 			(at 139.7 58.42 0)
 			(hide yes)
 			(show_name no)
@@ -3850,6 +3967,83 @@
 			(project "2027_Core_V1"
 				(path "/2c4b780f-5117-4c97-aaa2-49e48438515b/1eb93cc5-745c-4b38-adcd-5247dd86d929"
 					(reference "#PWR063")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 214.63 110.49 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "b238646f-c235-4c00-833c-bb5cccedf6ec")
+		(property "Reference" "#PWR077"
+			(at 214.63 116.84 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 214.63 114.554 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 214.63 110.49 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "03c0c94e-12e4-49c8-9190-8e2e758d89a6")
+		)
+		(instances
+			(project "2027_Core_V1"
+				(path "/2c4b780f-5117-4c97-aaa2-49e48438515b/1eb93cc5-745c-4b38-adcd-5247dd86d929"
+					(reference "#PWR077")
 					(unit 1)
 				)
 			)

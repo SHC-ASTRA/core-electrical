@@ -5089,13 +5089,14 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 71.12 53.34 0)
+			(at 73.66 57.1499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5489,13 +5490,14 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 232.41 35.56 0)
+			(at 234.95 39.3699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5912,13 +5914,14 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 232.41 105.41 0)
+			(at 234.95 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -5991,13 +5994,14 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 147.32 105.41 0)
+			(at 149.86 109.2199 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -7195,13 +7199,14 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 147.32 34.29 0)
+			(at 149.86 38.0999 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
@@ -7274,13 +7279,14 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 100.33 78.74 0)
+			(at 102.87 82.5499 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
+				(justify right)
 			)
 		)
 		(property "Footprint" ""
