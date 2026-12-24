@@ -1278,7 +1278,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "03bc2567-4a39-4356-b46d-6581602c69a7")
-		(property "Reference" "C4"
+		(property "Reference" "C17"
 			(at 117.856 91.694 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -1342,7 +1342,7 @@
 		(instances
 			(project "2027_Core_V1"
 				(path "/2c4b780f-5117-4c97-aaa2-49e48438515b/19f563e7-faac-4984-a728-b4e55560fdbb"
-					(reference "C4")
+					(reference "C17")
 					(unit 1)
 				)
 			)
@@ -1538,7 +1538,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_TO_SOT_SMD:TSOT-23-8"
+		(property "Footprint" "Footprints:SOT-23-THIN-8_DDF_TEX"
 			(at 140.716 62.738 0)
 			(hide yes)
 			(show_name no)

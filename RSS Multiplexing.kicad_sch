@@ -3709,7 +3709,7 @@
 		(uuid "fd6aff47-6933-43eb-b398-0c800054bcb6")
 	)
 	(label "CLK1"
-		(at 146.05 50.8 180)
+		(at 231.14 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3719,7 +3719,7 @@
 		(uuid "05eb74cd-0e8b-485e-9ff9-940fceb6f139")
 	)
 	(label "CLK1"
-		(at 21.59 88.9 180)
+		(at 21.59 96.52 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3729,7 +3729,7 @@
 		(uuid "07f138fb-e1a6-4124-8981-1a8c61ef4a3e")
 	)
 	(label "RX2"
-		(at 74.93 101.6 180)
+		(at 74.93 104.14 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3739,7 +3739,7 @@
 		(uuid "2074f1ac-5769-431b-a5c6-d16208c016b1")
 	)
 	(label "RX4"
-		(at 74.93 106.68 180)
+		(at 74.93 101.6 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3749,7 +3749,7 @@
 		(uuid "24838880-a387-409a-9af4-26d5dfe53913")
 	)
 	(label "CLK4"
-		(at 21.59 96.52 180)
+		(at 21.59 91.44 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3759,7 +3759,7 @@
 		(uuid "2e858060-4d21-477c-9ce2-6af2606a2e1c")
 	)
 	(label "CLK2"
-		(at 231.14 52.07 180)
+		(at 146.05 121.92 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3769,7 +3769,7 @@
 		(uuid "3cc53632-3adc-4c14-98ec-8eeefb11321b")
 	)
 	(label "RX1"
-		(at 186.69 48.26 0)
+		(at 271.78 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3779,7 +3779,7 @@
 		(uuid "916a5cb7-225a-4c5f-a4dd-477c4c173fd6")
 	)
 	(label "CLK2"
-		(at 21.59 91.44 180)
+		(at 21.59 93.98 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3789,7 +3789,7 @@
 		(uuid "94099072-21da-4b45-ab43-3d67c22593d2")
 	)
 	(label "RX3"
-		(at 186.69 119.38 0)
+		(at 186.69 48.26 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3799,7 +3799,7 @@
 		(uuid "9c3acac1-e259-4d7b-9f8e-e4e3f9a8a289")
 	)
 	(label "CLK3"
-		(at 21.59 93.98 180)
+		(at 21.59 88.9 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3809,7 +3809,7 @@
 		(uuid "c8120420-8832-43fb-855a-8b5b1618fa0c")
 	)
 	(label "CLK3"
-		(at 146.05 121.92 180)
+		(at 146.05 50.8 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3819,7 +3819,7 @@
 		(uuid "d2d322b9-b33d-4e93-986c-9c7a7e874184")
 	)
 	(label "RX2"
-		(at 271.78 49.53 0)
+		(at 186.69 119.38 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3829,7 +3829,7 @@
 		(uuid "df8c5982-5317-4e25-80ae-5e09fbaa8dbc")
 	)
 	(label "CLK4"
-		(at 231.14 121.92 180)
+		(at 231.14 52.07 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3839,7 +3839,7 @@
 		(uuid "e3fd8402-7a50-4cc6-b33a-3d59075178b6")
 	)
 	(label "RX4"
-		(at 271.78 119.38 0)
+		(at 271.78 49.53 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3849,7 +3849,7 @@
 		(uuid "e5095f20-d3cc-41a1-b71f-728a0a6ba03e")
 	)
 	(label "RX3"
-		(at 74.93 104.14 180)
+		(at 74.93 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3859,7 +3859,7 @@
 		(uuid "e54810fa-d36a-49ad-97f5-5f10e305b672")
 	)
 	(label "RX1"
-		(at 74.93 99.06 180)
+		(at 74.93 106.68 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3870,7 +3870,7 @@
 	)
 	(hierarchical_label "MA3-"
 		(shape input)
-		(at 187.96 133.35 0)
+		(at 187.96 62.23 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3892,7 +3892,7 @@
 	)
 	(hierarchical_label "SL1+"
 		(shape input)
-		(at 143.51 54.61 180)
+		(at 228.6 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3914,7 +3914,7 @@
 	)
 	(hierarchical_label "SL4+"
 		(shape input)
-		(at 228.6 125.73 180)
+		(at 228.6 55.88 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3925,7 +3925,7 @@
 	)
 	(hierarchical_label "SL1-"
 		(shape input)
-		(at 143.51 62.23 180)
+		(at 228.6 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3936,7 +3936,7 @@
 	)
 	(hierarchical_label "MA3+"
 		(shape input)
-		(at 187.96 125.73 0)
+		(at 187.96 54.61 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3947,7 +3947,7 @@
 	)
 	(hierarchical_label "MA1+"
 		(shape input)
-		(at 187.96 54.61 0)
+		(at 273.05 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3958,7 +3958,7 @@
 	)
 	(hierarchical_label "MA2+"
 		(shape input)
-		(at 273.05 55.88 0)
+		(at 187.96 125.73 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3980,7 +3980,7 @@
 	)
 	(hierarchical_label "MA1-"
 		(shape input)
-		(at 187.96 62.23 0)
+		(at 273.05 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -3991,7 +3991,7 @@
 	)
 	(hierarchical_label "SL4-"
 		(shape input)
-		(at 228.6 133.35 180)
+		(at 228.6 63.5 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4002,7 +4002,7 @@
 	)
 	(hierarchical_label "SL3+"
 		(shape input)
-		(at 143.51 125.73 180)
+		(at 143.51 54.61 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4035,7 +4035,7 @@
 	)
 	(hierarchical_label "MA4+"
 		(shape input)
-		(at 273.05 125.73 0)
+		(at 273.05 55.88 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4046,7 +4046,7 @@
 	)
 	(hierarchical_label "SL2+"
 		(shape input)
-		(at 228.6 55.88 180)
+		(at 143.51 125.73 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4057,7 +4057,7 @@
 	)
 	(hierarchical_label "MA4-"
 		(shape input)
-		(at 273.05 133.35 0)
+		(at 273.05 63.5 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4068,7 +4068,7 @@
 	)
 	(hierarchical_label "MA2-"
 		(shape input)
-		(at 273.05 63.5 0)
+		(at 187.96 133.35 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4079,7 +4079,7 @@
 	)
 	(hierarchical_label "SL2-"
 		(shape input)
-		(at 228.6 63.5 180)
+		(at 143.51 133.35 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4090,7 +4090,7 @@
 	)
 	(hierarchical_label "SL3-"
 		(shape input)
-		(at 143.51 133.35 180)
+		(at 143.51 62.23 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5316,7 +5316,7 @@
 		(in_pos_files yes)
 		(dnp no)
 		(uuid "5ded3d0a-b582-4471-aa9e-1f166acbd946")
-		(property "Reference" "C9"
+		(property "Reference" "C19"
 			(at 212.09 110.998 90)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5378,7 +5378,7 @@
 		(instances
 			(project "2027_Core_V1"
 				(path "/2c4b780f-5117-4c97-aaa2-49e48438515b/191f8a12-c533-46ce-8b8a-4732a0c39d3d"
-					(reference "C9")
+					(reference "C19")
 					(unit 1)
 				)
 			)
@@ -5577,7 +5577,7 @@
 				)
 			)
 		)
-		(property "Footprint" "Package_DFN_QFN:UQFN-16_1.8x2.6mm_P0.4mm"
+		(property "Footprint" "Footprints:RSV0016A"
 			(at 89.916 58.42 0)
 			(hide yes)
 			(show_name no)
